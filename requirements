@@ -1,0 +1,63 @@
+# =============================================================================
+# EducoPilot - Multi-Model Conversational AI System
+# Requirements file with all actual dependencies used in the project
+# =============================================================================
+
+# =============================================================================
+# CORE MACHINE LEARNING & AI
+# =============================================================================
+torch>=2.0.0                    # PyTorch for deep learning
+transformers>=4.30.0            # Hugging Face transformers library
+bert-score>=0.3.13              # BERT-based evaluation metrics
+
+# =============================================================================
+# LANGCHAIN ECOSYSTEM (RAG System)
+# =============================================================================
+langchain>=0.0.200              # Core LangChain framework
+langchain-community>=0.0.10     # Community integrations
+langchain-core>=0.1.0           # Core LangChain components
+langchain-ollama>=0.1.0         # Ollama integration for local models
+
+# =============================================================================
+# VECTOR DATABASE & EMBEDDINGS
+# =============================================================================
+chromadb>=0.4.0                 # Vector database for RAG
+fastembed>=0.2.0                # Fast embeddings (used by FastEmbedEmbeddings)
+
+# =============================================================================
+# WEB INTERFACE
+# =============================================================================
+streamlit>=1.25.0               # Web application framework
+streamlit-chat>=0.1.1           # Chat components for Streamlit
+
+# =============================================================================
+# DATA PROCESSING & UTILITIES
+# =============================================================================
+numpy>=1.24.0                   # Numerical computing
+matplotlib>=3.7.0               # Plotting and visualization
+graphviz>=0.20.0                # Graph visualization (used in generate.py)
+
+# =============================================================================
+# PDF PROCESSING
+# =============================================================================
+pypdf>=3.15.0                   # PDF processing (PyPDFLoader uses this)
+
+# =============================================================================
+# DEVELOPMENT & DEBUGGING
+# =============================================================================
+# Uncomment if you need Jupyter notebooks
+# jupyter>=1.0.0
+# ipykernel>=6.25.0
+
+# =============================================================================
+# OPTIONAL: GPU SUPPORT
+# =============================================================================
+# Uncomment for additional GPU support
+# torchvision>=0.15.0
+# torchaudio>=2.0.0
+
+# =============================================================================
+# SYSTEM DEPENDENCIES (installed separately)
+# =============================================================================
+# Ollama: Install from https://ollama.ai/download
+# Graphviz: Install system package (apt install graphviz / brew install graphviz) 
